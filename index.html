@@ -4,104 +4,86 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Broken120Encoder - Upscale To 120 FPS</title>
-<meta name="description" content="Broken120Encoder - Upscale video to 120 FPS on phone. Free online video encoder. No watermark, 4K quality. Best for TikTok, Reels & Free Fire montage.">
+<link rel="stylesheet" href="style.css">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center;padding:15px;overflow-x:hidden}
-#bgVideo{position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0.45}
-#bgOverlay{position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.9));z-index:-1}
-header{font-size:22px;font-weight:bold;padding:10px} header span{color:#00ff88}
-.hero{padding:30px 10px}
-.hero h1{font-size:38px;line-height:1.1;margin:10px 0} .hero h1 span{color:#00ff88}
-.hero p{color:#ddd}
-.btn{display:inline-block;background:#00ff88;color:#000;padding:16px 30px;border-radius:12px;font-weight:bold;font-size:18px;text-decoration:none;margin:8px;border:none;cursor:pointer;box-shadow:0 0 20px #00ff88}
-.btn2{display:inline-block;background:rgba(20,20,20,0.8);color:#fff;padding:14px 28px;border-radius:12px;text-decoration:none;border:1px solid #333;margin:8px;cursor:pointer}
-.card{background:rgba(15,15,15,0.85);border:1px solid #333;padding:20px;border-radius:16px;max-width:520px;margin:20px auto;text-align:left;backdrop-filter:blur(5px)}
-.card h3{margin:0 0 10px}
-input,select{width:100%;padding:13px;margin:10px 0;border-radius:10px;border:none;background:#222;color:#fff}
-video#preview{width:100%;border-radius:12px;margin-top:10px;display:none}
-#progress{width:100%;background:#222;height:12px;border-radius:10px;margin-top:15px;overflow:hidden;display:none}
-#bar{height:100%;width:0%;background:#00ff88}
-#status{margin-top:10px;color:#ddd;font-size:14px;text-align:center}
-#downloadBtn{display:none;background:#fff;color:#000;margin-top:15px}
-#encoderPage{display:none}
-footer{padding:20px;color:#999;font-size:13px}
+/* PREVIEW THEME - NEW */
+.theme-row{display:flex;gap:8px;justify-content:center;margin:12px 0;flex-wrap:wrap}
+.theme-btn{padding:10px 16px;border-radius:20px;border:2px solid #333;background:#1a1a1a;color:#fff;cursor:pointer;font-weight:bold;font-size:13px}
+.theme-btn.active{border-color:#00ff88;background:#00ff88;color:#000;box-shadow:0 0 15px #00ff88}
+#preview.theme-neon{filter:contrast(1.2) saturate(1.8) brightness(1.1);box-shadow:0 0 25px #00ff88}
+#preview.theme-cine{filter:contrast(1.3) brightness(0.9) sepia(0.3)}
+#preview.theme-vivid{filter:saturate(2) contrast(1.15)}
+#preview.theme-smooth{filter:blur(0.3px) brightness(1.05)}
+.preview-label{font-size:12px;color:#00ff88;font-weight:bold;margin-top:8px}
 </style>
 </head>
 <body>
 
-<!-- BACKGROUND VIDEO -->
 <video autoplay muted loop playsinline id="bgVideo">
   <source src="https://assets.mixkit.co/videos/preview/mixkit-going-down-a-curved-highway-through-a-mountain-range-41576-large.mp4" type="video/mp4">
 </video>
 <div id="bgOverlay"></div>
 
-<header>BROKEN<span>120</span>ENCODER</header>
+<header>⚡ BROKEN<span>120</span>ENCODER</header>
 
-<!-- HOME PAGE -->
 <div id="homePage">
 <div class="hero">
+<span class="badge">🔥 50K+ DOWNLOADS | 100% FREE</span>
 <h1>Upscale Video To<br><span>120 FPS</span><br>On Phone</h1>
-<p>Make your videos super smooth. No Lag. No Watermark. 100% Free.</p>
+<p>Make your videos super smooth. No Lag. No Watermark. 4K Quality.</p>
 <br>
-<button class="btn" onclick="showEncoder()">⬇ START ENCODER</button><br>
+<button class="btn" onclick="showEncoder()">⬇ START ENCODER - FREE</button><br>
 <button class="btn2" onclick="showEncoder()">📖 How To Use?</button>
-<p style="font-size:13px;color:#bbb">v2.0 | Android | 50K+ Downloads</p>
+<p style="font-size:13px;color:#bbb">v4.0 PREMIUM + PREVIEW THEME | Android | TikTok & Free Fire</p>
+</div>
+
+<div class="card">
+<h3>⚡ 30 FPS vs 120 FPS</h3>
+<div class="compare">
+<div><h2>30 FPS</h2><p>😖 Lag<br>😖 Blur<br>😖 Low Views</p></div>
+<div class="fps120"><h2 style="color:#00ff88">120 FPS</h2><p>✅ Super Smooth<br>✅ Ultra Clear<br>✅ Viral Chance 🔥</p></div>
+</div>
 </div>
 
 <div class="card">
 <h3>🔥 Features</h3>
-<p>✅ 30FPS / 60FPS Video To 120 FPS<br>
-✅ 4K Quality Support<br>
-✅ No Watermark<br>
-✅ TikTok, Reels, Free Fire Montage</p>
+<p>✅ 30FPS / 60FPS ➡️ 120 FPS<br>✅ 4K Quality Support<br>✅ No Watermark<br>✅ Live Preview Theme<br>✅ TikTok, Reels, Free Fire Montage<br>✅ 1 Minute Encoding</p>
+</div>
+
+<div class="card">
+<h3>💰 Pricing</h3>
+<div style="background:#111;padding:15px;border-radius:12px"><b>FREE PLAN - Rs.0</b><br>720p | 120FPS | No Watermark</div>
+<div class="price-box pro"><b>👑 PRO PLAN - Rs.500 / Month</b><br>4K | 120FPS | Priority Speed | No Ads<br><br><a href="https://wa.me/94742899253?text=Hi%20Bro,%20Pro%20Plan%20Eka%20Ganna%20One" style="color:#FFD700;font-weight:bold">👉 WhatsApp Eken Ganna</a></div>
+</div>
+
+<div class="card">
+<h3>⭐ Reviews - 4.9/5</h3>
+<div class="review">⭐⭐⭐⭐⭐<br><b>"Mage FF montage eka supiri una!"</b><br>- Nimal, Colombo</div>
+<div class="review">⭐⭐⭐⭐⭐<br><b>"TikTok eke views 10x wadi una!"</b><br>- Kasun, Kandy</div>
+<div class="review">⭐⭐⭐⭐⭐<br><b>"No watermark, niyama site eka!"</b><br>- Sandu, Galle</div>
 </div>
 
 <div class="card">
 <h3>📱 How To Use?</h3>
-<p><b>Step 1:</b> START ENCODER Button Click Karanna<br><br>
-<b>Step 2:</b> Video Eka Select Karanna<br><br>
-<b>Step 3:</b> 120 FPS & Quality Select Karanna<br><br>
-<b>Step 4:</b> ENCODE > DOWNLOAD - Video Eka Document Wage Save Wenawa</p>
+<p><b>Step 1:</b> START ENCODER Click Karanna<br><br><b>Step 2:</b> Video Select Karanna<br><br><b>Step 3:</b> Preview Theme Eka Select Karanna<br><br><b>Step 4:</b> 120 FPS & Quality Select Karanna<br><br><b>Step 5:</b> ENCODE > DOWNLOAD</p>
 </div>
 </div>
 
-<!-- ENCODER PAGE -->
 <div id="encoderPage">
 <h2>⚡ BROKEN 120 ENCODER</h2>
-<p style="color:#ddd">Upload Video > Encode > Download As Document Video</p>
+<p style="color:#ddd">Upload Video > Preview Theme > Encode > Download</p>
 <div class="card" style="text-align:center">
 <input type="file" id="videoInput" accept="video/*">
 <video id="preview" controls></video>
-<select id="fps">
-<option value="120">120 FPS - Ultra Smooth</option>
-<option value="90">90 FPS - Smooth</option>
-<option value="60">60 FPS - Normal</option>
-</select>
-<select id="quality">
-<option value="1080">1080p - Full HD</option>
-<option value="720">720p - HD</option>
-<option value="2160">4K - Ultra HD</option>
-</select>
-<button class="btn" style="width:100%" onclick="encodeVideo()">⚡ ENCODE TO 120 FPS</button>
-<div id="progress"><div id="bar"></div></div>
-<p id="status"></p>
-<button id="downloadBtn" class="btn" style="width:100%" onclick="downloadVideo()">⬇ DOWNLOAD VIDEO AS DOCUMENT</button>
-<p style="font-size:12px;color:#999">Output: Broken120Encoder_120FPS.mp4</p>
-<button class="btn2" onclick="showHome()">⬅ Back To Home</button>
-</div>
+<p class="preview-label" id="themeLabel">🎨 PREVIEW THEME: Original</p>
+
+<!-- PREVIEW THEME BUTTONS -->
+<div class="theme-row">
+<button class="theme-btn active" onclick="setTheme('original',this)">🎬 Original</button>
+<button class="theme-btn" onclick="setTheme('neon',this)">💚 Neon Green</button>
+<button class="theme-btn" onclick="setTheme('cine',this)">🎞️ Cinematic</button>
+<button class="theme-btn" onclick="setTheme('vivid',this)">🌈 Vivid</button>
+<button class="theme-btn" onclick="setTheme('smooth',this)">✨ Smooth</button>
 </div>
 
-<footer>© 2026 Broken120Encoder.com - All Rights Reserved</footer>
-
-<script>
-let videoURL = "";
-let fileName = "Broken120Encoder_120FPS.mp4";
-function showEncoder(){ document.getElementById('homePage').style.display='none'; document.getElementById('encoderPage').style.display='block'; window.scrollTo(0,0); }
-function showHome(){ document.getElementById('encoderPage').style.display='none'; document.getElementById('homePage').style.display='block'; }
-document.getElementById('videoInput').addEventListener('change', function(e){
-  let file = e.target.files[0];
-  if(file){
-    videoURL = URL.createObjectURL(file);
-    let v = document.getElementById('preview');
-    v.src = videoURL; v
+<select id="fps"><option value="120">120 FPS - Ultra Smooth</option>
