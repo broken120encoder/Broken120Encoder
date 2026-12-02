@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center;padding:0;overflow-x:hidden}
+#bgVideo{position:fixed;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0.4}
+#bgOverlay{position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.95));z-index:-1}
+header{font-size:24px;font-weight:900;padding:15px;letter-spacing:1px;text-shadow:0 0 15px #00ff88, 0 0 30px #00ff88;animation:float 3s ease-in-out infinite}
+header span{color:#00ff88}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero{padding:35px 15px;animation:fadeUp 0.8s ease}
+.hero h1{font-size:42px;line-height:1.1;margin:10px 0} .hero h1 span{color:#00ff88;text-shadow:0 0 20px #00ff88}
+.hero p{color:#ddd;font-size:16px}
+.btn{display:inline-block;background:#00ff88;color:#000;padding:17px 32px;border-radius:14px;font-weight:900;font-size:18px;text-decoration:none;margin:8px;border:none;cursor:pointer;box-shadow:0 0 25px #00ff88;transition:0.3s}
+.btn:active{transform:scale(0.95)}
+.btn2{display:inline-block;background:rgba(20,20,20,0.8);color:#fff;padding:14px 28px;border-radius:12px;text-decoration:none;border:1px solid #444;margin:8px;cursor:pointer}
+.badge{display:inline-block;background:rgba(0,255,136,0.15);border:1px solid #00ff88;color:#00ff88;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:bold}
+.card{background:rgba(15,15,15,0.88);border:1px solid #333;padding:20px;border-radius:18px;max-width:520px;margin:20px auto;text-align:left;backdrop-filter:blur(8px)}
+.card h3{margin:0 0 12px}
+input,select{width:100%;padding:13px;margin:10px 0;border-radius:10px;border:none;background:#222;color:#fff}
+video#preview{width:100%;border-radius:12px;margin-top:10px;display:none}
+#progress{width:100%;background:#222;height:12px;border-radius:10px;margin-top:15px;overflow:hidden;display:none}
+#bar{height:100%;width:0%;background:#00ff88}
+#status{margin-top:10px;color:#ddd;font-size:14px;text-align:center}
+#downloadBtn{display:none;background:#fff;color:#000;margin-top:15px}
+#encoderPage{display:none;padding:15px}
+.review{background:#1a1a1a;border-left:4px solid #00ff88;padding:14px;border-radius:10px;margin:10px 0;font-size:14px;text-align:left}
+.price-box{border:2px solid #00ff88;background:#0a1f14;padding:20px;border-radius:16px;margin:10px 0}
+.price-box.pro{border-color:#FFD700;background:#1f1a0a}
+.compare{display:flex;gap:10px;justify-content:center;margin:15px 0}
+.compare div{flex:1;background:#1a1a1a;padding:15px;border-radius:12px;border:1px solid #333}
+.compare .fps120{border-color:#00ff88;box-shadow:0 0 15px rgba(0,255,136,0.3)}
+#waBtn{position:fixed;bottom:20px;right:20px;background:#25D366;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 0 20px #25D366;z-index:100}
+footer{padding:20px;color:#999;font-size:13px}
