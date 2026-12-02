@@ -18,7 +18,20 @@
 </style>
 </head>
 <body>
+<!-- MUSIC CODE START -->
+<audio id="bgMusic" loop>
+  <source src="invincible.mp3" type="audio/mpeg">
+</audio>
 
+<button onclick="playSong()" style="position:fixed;top:15px;right:15px;z-index:999;background:#00ff88;color:#000;border:none;padding:12px 18px;border-radius:25px;font-weight:900;cursor:pointer;box-shadow:0 0 20px #00ff88;">🎵 Music Play</button>
+
+<script>
+function playSong(){
+  let m = document.getElementById('bgMusic');
+  if(m.paused){ m.play(); } else { m.pause(); }
+}
+</script>
+<!-- MUSIC CODE END -->
 <video autoplay muted loop playsinline id="bgVideo">
   <source src="https://assets.mixkit.co/videos/preview/mixkit-going-down-a-curved-highway-through-a-mountain-range-41576-large.mp4" type="video/mp4">
 </video>
